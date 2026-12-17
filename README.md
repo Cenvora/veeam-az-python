@@ -1,6 +1,6 @@
 <h1 align="center">
 <br>
-<img src="https://raw.githubusercontent.com/Cenvora/veeam-az/main/media/Veeam_logo_2024_RGB_main_20.png"
+<img src="https://raw.githubusercontent.com/Cenvora/veeam-az-python/main/media/Veeam_logo_2024_RGB_main_20.png"
      alt="Veeam Logo"
      height="100">
 <br>
@@ -72,7 +72,7 @@ Requires Python 3.11 or later.
 ### From Source
 Clone the repository and install dependencies:
 ```sh
-git clone https://github.com/Cenvora/veeam-az.git
+git clone https://github.com/Cenvora/veeam-az-python.git
 cd veeam-az
 pip install -e .
 ```
