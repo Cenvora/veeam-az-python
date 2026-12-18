@@ -8,6 +8,9 @@
 Veeam Backup for Azure Python API Wrapper
 </h1>
 
+> [!IMPORTANT]
+> **This repository is archived.** The SDK now lives in [Cenvora/veeam-az](https://github.com/Cenvora/veeam-az): one Rust core with Python and Go wrappers. The `veeam-az` package on PyPI is published from there from 1.0.0 on (`pip install -U veeam-az`); the 0.x releases came from this repository.
+
 <h4 align="center">
 Python package for interacting with the Veeam Backup for Azure REST API
 </h4>
